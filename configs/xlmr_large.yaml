@@ -1,0 +1,15 @@
+name: xlmr_large
+model: FacebookAI/xlm-roberta-large
+max_len: 512
+epochs: 8
+decay_epochs: 5
+patience: 3
+evals_per_epoch: 2
+batch_tokens: 4096
+grad_accum: 1
+lr: 2.0e-5
+head_lr: 1.0e-4
+llrd: 0.95
+warmup_ratio: 0.1
+freeze_embeddings: true
+grad_checkpointing: true

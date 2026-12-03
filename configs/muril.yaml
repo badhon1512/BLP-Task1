@@ -1,0 +1,8 @@
+name: muril
+model: google/muril-base-cased
+max_len: 512
+epochs: 15
+patience: 3
+batch_prompts: 4
+grad_accum: 2
+lr: 3.0e-5
